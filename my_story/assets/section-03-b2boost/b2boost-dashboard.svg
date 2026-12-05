@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><style>
+.t{font:700 32px Arial,sans-serif;fill:#172033}.s{font:18px Arial,sans-serif;fill:#475467}.h{font:700 20px Arial,sans-serif;fill:#172033}.b{font:16px Arial,sans-serif;fill:#475467}.panel{fill:#f8fafc;stroke:#cbd5e1;stroke-width:2}.accent{fill:#eaf2ff;stroke:#7aa2e8;stroke-width:2}.line{stroke:#4b78c2;stroke-width:4;fill:none}
+</style></defs>
+<rect width="1200" height="760" fill="#fff"/>
+<text x="55" y="65" class="t">B2Boost · концептуальная модель аналитического кабинета</text>
+<text x="55" y="100" class="s">Иллюстрация структуры сценария, не реальный скриншот интерфейса</text>
+<rect x="55" y="135" width="1090" height="75" rx="14" class="panel"/>
+<text x="85" y="180" class="h">Период отчёта · фильтры · параметры выборки</text>
+<rect x="55" y="235" width="250" height="150" rx="16" class="accent"/>
+<text x="180" y="275" text-anchor="middle" class="h">Ключевые</text><text x="180" y="302" text-anchor="middle" class="h">показатели</text>
+<text x="180" y="345" text-anchor="middle" class="b">агрегированная</text><text x="180" y="368" text-anchor="middle" class="b">статистика</text>
+<rect x="330" y="235" width="500" height="300" rx="16" class="panel"/>
+<text x="580" y="275" text-anchor="middle" class="h">График динамики</text>
+<path d="M385 455 L455 420 L520 438 L585 350 L655 375 L720 310 L785 330" class="line"/>
+<path d="M385 475 H790 M385 315 V475" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<g fill="#4b78c2"><circle cx="455" cy="420" r="7"/><circle cx="520" cy="438" r="7"/><circle cx="585" cy="350" r="7"/><circle cx="655" cy="375" r="7"/><circle cx="720" cy="310" r="7"/></g>
+<rect x="855" y="235" width="290" height="300" rx="16" class="panel"/>
+<text x="1000" y="275" text-anchor="middle" class="h">Воронка</text>
+<path d="M900 315 H1100 L1075 365 H925 Z" fill="#dbeafe" stroke="#7aa2e8" stroke-width="2"/>
+<path d="M925 380 H1075 L1050 430 H950 Z" fill="#bfdbfe" stroke="#7aa2e8" stroke-width="2"/>
+<path d="M950 445 H1050 L1025 495 H975 Z" fill="#93c5fd" stroke="#7aa2e8" stroke-width="2"/>
+<rect x="55" y="565" width="690" height="135" rx="16" class="panel"/>
+<text x="85" y="605" class="h">Таблица аналитических данных</text>
+<path d="M85 625 H715 M85 650 H715 M85 675 H715" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M260 625 V690 M440 625 V690 M590 625 V690" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="770" y="565" width="375" height="135" rx="16" class="accent"/>
+<text x="955" y="610" text-anchor="middle" class="h">Формы и заявки</text>
+<text x="955" y="645" text-anchor="middle" class="b">создание · отправка · статус</text>
+<text x="55" y="735" class="b">Детали конкретных экранов и личные модули разработчика требуют сверки.</text>
+</svg>

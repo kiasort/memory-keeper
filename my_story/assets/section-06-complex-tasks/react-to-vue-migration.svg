@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><style>
+.t{font:700 32px Arial,sans-serif;fill:#172033}.s{font:18px Arial,sans-serif;fill:#475467}.h{font:700 21px Arial,sans-serif;fill:#172033}.b{font:16px Arial,sans-serif;fill:#475467}.card{fill:#f8fafc;stroke:#94a3b8;stroke-width:2}.blue{fill:#eaf2ff;stroke:#7aa2e8;stroke-width:2}.green{fill:#e9f8ef;stroke:#45a36f;stroke-width:2}.arr{stroke:#64748b;stroke-width:3;fill:none;marker-end:url(#m)}
+</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="650" fill="#fff"/>
+<text x="55" y="65" class="t">React → Vue 3 · аналитическая страница</text>
+<text x="55" y="100" class="s">Концептуальная последовательность миграции с сохранением поведения</text>
+<rect x="55" y="160" width="235" height="145" rx="16" class="blue"/>
+<text x="172" y="205" text-anchor="middle" class="h">React legacy</text><text x="172" y="245" text-anchor="middle" class="b">текущая страница</text><text x="172" y="270" text-anchor="middle" class="b">графики · фильтры</text>
+<path d="M290 232 H340" class="arr"/>
+<rect x="355" y="160" width="235" height="145" rx="16" class="card"/>
+<text x="472" y="205" text-anchor="middle" class="h">Разбор сценариев</text><text x="472" y="245" text-anchor="middle" class="b">данные · состояния</text><text x="472" y="270" text-anchor="middle" class="b">зависимости</text>
+<path d="M590 232 H640" class="arr"/>
+<rect x="655" y="160" width="235" height="145" rx="16" class="card"/>
+<text x="772" y="205" text-anchor="middle" class="h">Vue 3</text><text x="772" y="245" text-anchor="middle" class="b">новая реализация</text><text x="772" y="270" text-anchor="middle" class="b">компоненты и логика</text>
+<path d="M890 232 H940" class="arr"/>
+<rect x="955" y="160" width="190" height="145" rx="16" class="green"/>
+<text x="1050" y="205" text-anchor="middle" class="h">Проверка</text><text x="1050" y="245" text-anchor="middle" class="b">паритет сценариев</text><text x="1050" y="270" text-anchor="middle" class="b">и регрессия</text>
+<rect x="55" y="380" width="1090" height="155" rx="18" class="card"/>
+<text x="85" y="425" class="h">Что важно сохранить</text>
+<rect x="85" y="450" width="220" height="55" rx="10" class="blue"/><text x="195" y="485" text-anchor="middle" class="b">фильтры и параметры</text>
+<rect x="335" y="450" width="220" height="55" rx="10" class="blue"/><text x="445" y="485" text-anchor="middle" class="b">графики и данные</text>
+<rect x="585" y="450" width="220" height="55" rx="10" class="blue"/><text x="695" y="485" text-anchor="middle" class="b">отчёты и состояния</text>
+<rect x="835" y="450" width="270" height="55" rx="10" class="green"/><text x="970" y="485" text-anchor="middle" class="b">привычный UX</text>
+<text x="55" y="600" class="b">Это безопасная модель объяснения; фактический порядок этапов и инструменты проверки уточняются.</text>
+</svg>

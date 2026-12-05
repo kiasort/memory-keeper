@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><style>
+.t{font:700 30px Arial,sans-serif;fill:#172033}.s{font:18px Arial,sans-serif;fill:#344054}.h{font:700 21px Arial,sans-serif;fill:#172033}.b{font:16px Arial,sans-serif;fill:#475467}.box{fill:#f8fafc;stroke:#94a3b8;stroke-width:2}.blue{fill:#eaf2ff;stroke:#5b8def;stroke-width:2}.green{fill:#e9f8ef;stroke:#45a36f;stroke-width:2}.arrow{stroke:#64748b;stroke-width:3;fill:none;marker-end:url(#a)}
+</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="650" fill="#ffffff"/>
+<text x="60" y="65" class="t">Extyl: Kanban → Scrum</text>
+<text x="60" y="100" class="s">Упрощённая схема личного опыта, не точная копия командной доски</text>
+<rect x="60" y="145" width="500" height="410" rx="22" class="blue"/>
+<text x="90" y="190" class="h">Kanban · примерно 9–10 месяцев</text>
+<text x="90" y="220" class="b">2021–2022 · процесс существовал до моего прихода</text>
+<g>
+<rect x="90" y="270" width="190" height="85" rx="12" class="box"/><text x="185" y="305" text-anchor="middle" class="h">Backlog</text><text x="185" y="330" text-anchor="middle" class="b">готовые задачи</text>
+<rect x="340" y="270" width="185" height="85" rx="12" class="box"/><text x="432" y="305" text-anchor="middle" class="h">В работе</text><text x="432" y="330" text-anchor="middle" class="b">реализация</text>
+<path d="M280 312 H330" class="arrow"/>
+<rect x="90" y="410" width="190" height="85" rx="12" class="box"/><text x="185" y="445" text-anchor="middle" class="h">Review / QA</text><text x="185" y="470" text-anchor="middle" class="b">проверка</text>
+<rect x="340" y="410" width="185" height="85" rx="12" class="green"/><text x="432" y="445" text-anchor="middle" class="h">Готово</text><text x="432" y="470" text-anchor="middle" class="b">приёмка</text>
+<path d="M432 355 V390 H185 V400" class="arrow"/><path d="M280 452 H330" class="arrow"/>
+</g>
+<path d="M580 350 H625" class="arrow"/>
+<rect x="650" y="145" width="490" height="410" rx="22" class="green"/>
+<text x="680" y="190" class="h">Scrum · следующий этап</text>
+<text x="680" y="220" class="b">Командная работа вокруг спринтов</text>
+<g>
+<rect x="690" y="265" width="185" height="75" rx="12" class="box"/><text x="782" y="295" text-anchor="middle" class="h">Refinement</text><text x="782" y="318" text-anchor="middle" class="b">уточнение</text>
+<rect x="915" y="265" width="185" height="75" rx="12" class="box"/><text x="1007" y="295" text-anchor="middle" class="h">Planning</text><text x="1007" y="318" text-anchor="middle" class="b">план спринта</text>
+<path d="M875 302 H905" class="arrow"/>
+<rect x="690" y="390" width="185" height="75" rx="12" class="box"/><text x="782" y="420" text-anchor="middle" class="h">Daily + Dev</text><text x="782" y="443" text-anchor="middle" class="b">работа и синк</text>
+<rect x="915" y="390" width="185" height="75" rx="12" class="box"/><text x="1007" y="420" text-anchor="middle" class="h">QA / Review</text><text x="1007" y="443" text-anchor="middle" class="b">проверка итога</text>
+<path d="M1007 340 V380" class="arrow"/><path d="M875 427 H905" class="arrow"/>
+</g>
+<text x="60" y="610" class="b">Схема показывает смену подхода; точные даты перехода и Scrum-ритуалы уточняются.</text>
+</svg>
